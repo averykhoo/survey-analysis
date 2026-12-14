@@ -160,3 +160,7 @@ cython_debug/
 #  option (not recommended) you can uncomment the following to ignore the entire idea folder.
 .idea/
 
+dora_analysis_output_pymc/
+dora_analysis_output_pymc-old/
+survey-analysis-2026-06-29-3.zip
+build_system_prompt.py

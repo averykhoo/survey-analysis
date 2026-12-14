@@ -13,7 +13,7 @@ arviz-stats
 arviz-plots
 h5netcdf
 h5py
-
+coloraide
 numba
 numpyro
 jax
